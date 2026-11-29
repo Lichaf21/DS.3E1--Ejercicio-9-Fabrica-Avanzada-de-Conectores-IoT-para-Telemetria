@@ -1,0 +1,1 @@
+public class FabricaHTTP implements FabricaProtocoloIoT { public ConectorIoT crear(String credencial) throws Exception { if (credencial==null||credencial.length()<8) throw new Exception("Credencial HTTP inválida"); return new ConectorHTTP(); } }
